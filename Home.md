@@ -17,7 +17,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - HDMI monitor
 - HDMI cable
 
-![NXP i.MX8 PLUS EVK Board.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/NXP%20i.MX8%20PLUS%20EVK%20Board.png)
+![EVK_Board.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Board_to_USB_download.jpg)
 - [Host PC Setup](Host PC Setup)
 
 ## Host PC Setup
@@ -37,7 +37,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Ensure the board is powered off
 - Set the DIP switches to eMMC boot mode
 
-![DIP switches to eMMC boot.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/DIP%20switches%20to%20eMMC%20boot.png)
+![DIP_switches_to_eMMC.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/DIP_switches_to_eMMC.jpg)
 
 - Connect monitor to HDMI port
 - Plug in power adapter to USB C Port 0
@@ -64,16 +64,16 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Locate the install.wim file and copy it into memory by right clicking and selecting Copy
 - Navigate back up to your root nxp folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for windows IoT. Enter the IoTEntOnNXP folder and paste the install.wim file into this folder
 
-### Inject NXP Drivers into the Image
+#### Inject NXP Drivers into the Image
 - Open the command prompt as an administrator and navigate to that same IoTEntOnNXP folder
 - Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`
 > Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.
 
-![Install.wim.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Install.wim.png)
+![Install_wim_.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Install_wim_.jpg)
 
-### Deploy Image to MicroSD Card
+#### Deploy Image to MicroSD Card
 - If not already open, open a command prompt as administrator
 - Run the disk part command and type list disk to show the disks on the Host PC
 - Insert the microSD card into the host PC (using an adapter if necessary)
@@ -88,7 +88,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 > Note: This command can take 10 to 15 minutes to complete.
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
 
-![Windows PE operating system.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Windows%20PE%20operating%20system.png)
+![Windows_operating_system.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Windows_operating_system.jpg)
 
 - Safely eject microSD card from host PC.
 At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.
@@ -103,14 +103,14 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 - Power off board
 - Switch the target board to USB download mode using DIP switches
 
-![Board to USB download mode.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Board%20to%20USB%20download%20mode.png)
+![Board_to_USB_download.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Board_to_USB_download.jpg)
 
 - Connect a USB-C cable to the desktop and the board's USB-C port. Then turn on the board
 - Execute the command:
 `.\flash_bootloader.cmd /device MX8M_PLUS_EVK /secure 0`
 > Note: The command syntax is as follows:
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`
-##### where the `/secure` parameter specifies whether to use a secure build of the firmware. This guide recommends using unsigned firmware and the command expects the file to be named firmware_uuu.bin.
+
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
 > Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
 At this point the board is capable of booting from onboard eMMC.
@@ -120,7 +120,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
 
-![board to enable microSD card boot.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/board%20to%20enable%20microSD%20card%20boot.png)
+![board _to _enable _microSD _card.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/board%20_to%20_enable%20_microSD%20_card.jpg)
 
 - Connect monitor to HDMI port
 - Plug in power adapter to USB C Port 0
@@ -135,7 +135,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Ensure board is powered off
 - Set the DIP switches back to eMMC boot mode. (The microSD may remain installed but is no longer necessary.)
 
-![DIP Switches back to eMMC boot mode.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/DIP%20Switches%20back%20to%20eMMC%20boot%20mode.png)
+![DIP_Switches-back_to_eMMC.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/DIP_Switches-back_to_eMMC.jpg)
 
 - Toggle power switch to ON
 - Ensure windows displays on the HDMI monitor
