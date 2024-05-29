@@ -1,4 +1,10 @@
-[Home](Home)
+
+
+
+
+
+
+
 # Installing Windows 10 IoT Enterprise LTSC 2021 on the NXP i.MX8 PLUS ARM EVK
 This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. The process outlined in this guide shows one method which should take about an hour. References to additional options and background information are included in the appendix.
 ## Prerequisite Hardware
@@ -12,9 +18,9 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - HDMI cable
 
 ![NXP i.MX8 PLUS EVK Board.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/NXP%20i.MX8%20PLUS%20EVK%20Board.png)
+---
+- [Host PC Setup](Host PC Setup)
 
-
-### Section 2 {#section2}
 ## Host PC Setup
 - Create a folder on the root of your Host PC named c:\nxp. Downloaded items in future steps should be saved in this folder unless otherwise specified
 - Go to nxp.com and set up an account to download the BSP prebuild binaries
@@ -58,6 +64,8 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Navigate to the sources folder on the Win 10 IoT Ent LTSC 2021 Arm ISO that is mounted
 - Locate the install.wim file and copy it into memory by right clicking and selecting Copy
 - Navigate back up to your root nxp folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for windows IoT. Enter the IoTEntOnNXP folder and paste the install.wim file into this folder
+---
+
 
 ### Inject NXP Drivers into the Image
 - Open the command prompt as an administrator and navigate to that same IoTEntOnNXP folder
