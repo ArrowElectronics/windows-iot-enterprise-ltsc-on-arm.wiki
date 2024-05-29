@@ -17,7 +17,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - HDMI monitor
 - HDMI cable
 
-![EVK_Board.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Board_to_USB_download.jpg)
+![EVK_Board.jpg](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK_Board.jpg)
 - [Host PC Setup](Host PC Setup)
 
 ## Host PC Setup
