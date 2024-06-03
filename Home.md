@@ -95,7 +95,6 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 > Note: This command can take 10 to 15 minutes to complete.
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
 
-
 <br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Windows%20operating%20system.png" alt="Windows operating system.png">
 </div><br>
@@ -112,7 +111,6 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 - Download the UUU tool and copy it into the `firmware\tools\uuu\` directory
 - Power off board
 - Switch the target board to USB download mode using DIP switches
-
 
 <br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/USB%20download%20mode.png" alt="USB download mode.png">
