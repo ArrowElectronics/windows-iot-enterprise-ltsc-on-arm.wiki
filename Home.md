@@ -162,10 +162,10 @@ At this point the board is capable of booting from onboard eMMC.
 ## Appendix
 This quick start guide contains all necessary steps to install Windows IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. Many of these steps came from the following resources. For further information, please review them directly.
 
-1. [Windows 10 IoT Enterprise for i.MX Applications Processors Main Website](https://www.nxp.com/design/software/embedded-software/i-mx-software/windows-10-iot-enterprise-for-i-mx-applications-processors:IMXWIN10IOT)
-2. [NXP i.MX Windows 10 IoT Enterprise Quick Start Guide](https://www.nxp.com/docs/en/quick-reference-guide/IMXWQSG.pdf)
-3. [Microsoft Getting Started with Windows 10 IoT Enterprise on the NXP i.MX 8M Plus EVK YouTube Video](https://youtu.be/mDbfaneYy8Y?si=hefApkId_mfZNSW_)
-4. [How to Install Windows IoT Enterprise on an ARM NXP I.MX8M Plus Board](https://www.youtube.com/watch?v=JAb-wy5k5Ms)
+[Windows 10 IoT Enterprise for i.MX Applications Processors Main Website](https://www.nxp.com/design/software/embedded-software/i-mx-software/windows-10-iot-enterprise-for-i-mx-applications-processors:IMXWIN10IOT)
+[NXP i.MX Windows 10 IoT Enterprise Quick Start Guide](https://www.nxp.com/docs/en/quick-reference-guide/IMXWQSG.pdf)
+[Microsoft Getting Started with Windows 10 IoT Enterprise on the NXP i.MX 8M Plus EVK YouTube Video](https://youtu.be/mDbfaneYy8Y?si=hefApkId_mfZNSW_)
+[How to Install Windows IoT Enterprise on an ARM NXP I.MX8M Plus Board](https://www.youtube.com/watch?v=JAb-wy5k5Ms)
 
 MicroSD card densities larger than 32 GB may also be used with some changes. A 64 GB card was tested to work as long as the make-winpe-enterprise.cmd file is modified before running the command. Edit the make-winpe-enterprise.cmd file at or near line 807 as follows:
 
