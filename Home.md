@@ -120,7 +120,8 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
 >**Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
 **At this point the board is capable of booting from onboard eMMC.**
-<br><br>### PART 5 – Installing Windows<br>
+<br><br>
+### PART 5 – Installing Windows<br>
 - Ensure board is powered off
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
