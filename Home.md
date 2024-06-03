@@ -102,7 +102,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Safely eject microSD card from host PC.
 At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.
 
-### PART 4 - Flashing NXP Bootloader Firmware to eMMC
+### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
 By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install windows from an microSD card or any extra cables. Note: The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
 - To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
@@ -126,7 +126,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 > Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
 At this point the board is capable of booting from onboard eMMC.
 
-### PART 5 – Installing Windows
+### PART 5 – Installing Windows<br>
 - Ensure board is powered off
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
@@ -144,7 +144,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Connect a USB hub to USB port 1 and connect a mouse and keyboard to the hub
 - Carry out the windows installation process
 
-### PART 6 – Booting the Board into Windows from eMMC
+### PART 6 – Booting the Board into Windows from eMMC<br>
 
 - Ensure board is powered off
 - Set the DIP switches back to eMMC boot mode. (The microSD may remain installed but is no longer necessary.)
