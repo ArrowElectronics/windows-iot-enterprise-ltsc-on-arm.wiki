@@ -106,7 +106,7 @@ By flashing the bootloader to the eMMC memory, it will be possible for the board
 1. To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 2. Navigate to the firmware directory. In the source package, it is in ```imx-windows-iot\BSP\firmware```
-3. create a directory, tools and inside this directory, create a directory uuu
+3. Create a directory, tools and inside this directory, create a directory uuu
 4. Download the UUU tool and copy it into the `firmware\tools\uuu\` directory
 5. Power off board
 6. Switch the target board to USB download mode using DIP switches
