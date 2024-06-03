@@ -13,7 +13,9 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 
 <br><br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png" alt="EVK Board.png">
-</div><br><br>
+</div><br>
+<center>i.MX 8M Plus EVK Board</center>
+
 
 ## Host PC Setup<br>
 1. Create a folder on the root of your Host PC named `c:\nxp`. Downloaded items in future steps should be saved in this folder unless otherwise specified
