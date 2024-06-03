@@ -18,7 +18,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 
 
 
-- [Host PC Setup](Host PC Setup)
+- [Host PC Setup](Host PC Setup)<br><br>
 
 ## Host PC Setup
 - Create a folder on the root of your Host PC named c:\nxp. Downloaded items in future steps should be saved in this folder unless otherwise specified
@@ -29,7 +29,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
 - Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
 > Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft. 
-- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step
+- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
 
 
 ### PART 1 – Verifying Initial EVK Functionality
@@ -46,16 +46,16 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Plug in power adapter to USB C Port 0
 - Toggle power switch to ON
 - Ensure red power LED illuminates
-- Ensure the linux desktop displays on the HDMI monitor
+- Ensure the linux desktop displays on the HDMI monitor<br>
 
 ### PART 2 – Host PC Software Installation
 - Unzip the NXP BSP prebuild binaries for windows IoT
 - Install ADK by running adksetup.exe. Use default settings
-- Install the WinPE ADK add-on by running adkwinpesetup.exe. Use default settings
+- Install the WinPE ADK add-on by running adkwinpesetup.exe. Use default settings<br>
 
 
-### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card
-#### Prepare Windows Image
+### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card<br>
+#### Prepare Windows Image<br>
 - If necessary, unzip the windows OPK download
 - Locate the Windows 10 IoT Ent Arm64 ISO Image file. Path and file names may vary depending on version. Here is an example of where to access the file:
 
