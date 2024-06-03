@@ -1,6 +1,6 @@
 
 # Installing Windows 10 IoT Enterprise LTSC 2021 on the NXP i.MX8 PLUS ARM EVK
-This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. The process outlined in this guide shows one method which should take about an hour. References to additional options and background information are included in the appendix.
+This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. The process outlined in this guide shows one method which should take about an hour. References to additional options and background information are included in the appendix.<br><br>
 ## Prerequisite Hardware
 - Host PC – running windows 10 or ideally windows 11
 - NXP i.MX 8M plus EVK w/power cable & USB type C cable
@@ -152,9 +152,9 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 
 - Toggle power switch to ON
 - Ensure windows displays on the HDMI monitor
-- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.<br><br>
+- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.<br><br><br><br>
 
-## Appendix<br><br>
+## Appendix
 This quick start guide contains all necessary steps to install Windows IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. Many of these steps came from the following resources. For further information, please review them directly.
 
 - [Windows 10 IoT Enterprise for i.MX Applications Processors Main Website](https://www.nxp.com/design/software/embedded-software/i-mx-software/windows-10-iot-enterprise-for-i-mx-applications-processors:IMXWIN10IOT)
