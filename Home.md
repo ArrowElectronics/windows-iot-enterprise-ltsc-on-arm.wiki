@@ -15,7 +15,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png" alt="EVK Board.png">
 </div>
 
-<div align="center">**i.MX 8M Plus EVK Board**</div><br>
+**<div align="center">i.MX 8M Plus EVK Board</div><br>**
 
 
 ## Host PC Setup<br>
