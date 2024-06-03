@@ -152,7 +152,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 
 - Toggle power switch to ON
 - Ensure windows displays on the HDMI monitor
-- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.<br><br><br><br>
+- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.<br><br>
 
 ## Appendix
 This quick start guide contains all necessary steps to install Windows IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. Many of these steps came from the following resources. For further information, please review them directly.
