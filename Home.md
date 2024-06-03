@@ -16,8 +16,8 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - USB hub which allows multiple USB devices
 - HDMI monitor
 - HDMI cable
-
-![EVK Board.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png)
+<br>
+![EVK Board.png](https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png)<br>
 - [Host PC Setup](Host PC Setup)
 
 ## Host PC Setup
