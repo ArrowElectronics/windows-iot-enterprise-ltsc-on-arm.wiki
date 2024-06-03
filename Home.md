@@ -29,7 +29,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
 - Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
 > Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft. 
-- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
+- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br>
 
 
 ### PART 1 – Verifying Initial EVK Functionality
@@ -46,15 +46,15 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Plug in power adapter to USB C Port 0
 - Toggle power switch to ON
 - Ensure red power LED illuminates
-- Ensure the linux desktop displays on the HDMI monitor<br>
+- Ensure the linux desktop displays on the HDMI monitor<br><br>
 
-### PART 2 – Host PC Software Installation<br><br>
+### PART 2 – Host PC Software Installation<br>
 - Unzip the NXP BSP prebuild binaries for windows IoT
 - Install ADK by running adksetup.exe. Use default settings
-- Install the WinPE ADK add-on by running adkwinpesetup.exe. Use default settings<br>
+- Install the WinPE ADK add-on by running adkwinpesetup.exe. Use default settings<br><br>
 
 
-### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card<br><br>
+### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card<br>
 #### Prepare Windows Image<br>
 - If necessary, unzip the windows OPK download
 - Locate the Windows 10 IoT Ent Arm64 ISO Image file. Path and file names may vary depending on version. Here is an example of where to access the file:
@@ -100,9 +100,9 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 </div><br><br>
 
 - Safely eject microSD card from host PC.
-At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.
+At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.<br><br>
 
-### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br><br>
+### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
 By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install windows from an microSD card or any extra cables. Note: The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
 - To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
@@ -124,9 +124,9 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
 > Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
-At this point the board is capable of booting from onboard eMMC.
+At this point the board is capable of booting from onboard eMMC.<br><br>
 
-### PART 5 – Installing Windows<br><br>
+### PART 5 – Installing Windows<br>
 - Ensure board is powered off
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
@@ -142,9 +142,9 @@ At this point the board is capable of booting from onboard eMMC.
 - Ensure red power LED illuminates
 - Ensure that the windows installation process can be seen on the HDMI monitor
 - Connect a USB hub to USB port 1 and connect a mouse and keyboard to the hub
-- Carry out the windows installation process
+- Carry out the windows installation process<br><br>
 
-### PART 6 – Booting the Board into Windows from eMMC<br><br>
+### PART 6 – Booting the Board into Windows from eMMC<br>
 
 - Ensure board is powered off
 - Set the DIP switches back to eMMC boot mode. (The microSD may remain installed but is no longer necessary.)
