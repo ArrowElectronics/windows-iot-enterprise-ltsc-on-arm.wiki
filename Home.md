@@ -48,13 +48,13 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Ensure red power LED illuminates
 - Ensure the linux desktop displays on the HDMI monitor<br>
 
-### PART 2 – Host PC Software Installation
+### PART 2 – Host PC Software Installation<br><br>
 - Unzip the NXP BSP prebuild binaries for windows IoT
 - Install ADK by running adksetup.exe. Use default settings
 - Install the WinPE ADK add-on by running adkwinpesetup.exe. Use default settings<br>
 
 
-### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card<br>
+### PART 3 – Preparing the Windows 10 IoT Ent Arm Installer and flashing it to the MicroSD Card<br><br>
 #### Prepare Windows Image<br>
 - If necessary, unzip the windows OPK download
 - Locate the Windows 10 IoT Ent Arm64 ISO Image file. Path and file names may vary depending on version. Here is an example of where to access the file:
@@ -102,7 +102,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Safely eject microSD card from host PC.
 At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.
 
-### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
+### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br><br>
 By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install windows from an microSD card or any extra cables. Note: The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
 - To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
@@ -126,7 +126,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 > Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
 At this point the board is capable of booting from onboard eMMC.
 
-### PART 5 – Installing Windows<br>
+### PART 5 – Installing Windows<br><br>
 - Ensure board is powered off
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
@@ -144,7 +144,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Connect a USB hub to USB port 1 and connect a mouse and keyboard to the hub
 - Carry out the windows installation process
 
-### PART 6 – Booting the Board into Windows from eMMC<br>
+### PART 6 – Booting the Board into Windows from eMMC<br><br>
 
 - Ensure board is powered off
 - Set the DIP switches back to eMMC boot mode. (The microSD may remain installed but is no longer necessary.)
@@ -159,7 +159,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Ensure windows displays on the HDMI monitor
 - Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.
 
-## Appendix
+## Appendix<br><br>
 This quick start guide contains all necessary steps to install Windows IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. Many of these steps came from the following resources. For further information, please review them directly.
 
 - [Windows 10 IoT Enterprise for i.MX Applications Processors Main Website](https://www.nxp.com/design/software/embedded-software/i-mx-software/windows-10-iot-enterprise-for-i-mx-applications-processors:IMXWIN10IOT)
