@@ -1,10 +1,4 @@
 
-
-
-
-
-
-
 # Installing Windows 10 IoT Enterprise LTSC 2021 on the NXP i.MX8 PLUS ARM EVK
 This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. The process outlined in this guide shows one method which should take about an hour. References to additional options and background information are included in the appendix.
 ## Prerequisite Hardware
@@ -17,9 +11,9 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - HDMI monitor
 - HDMI cable
 
-<br><div align="center">
+<br><br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png" alt="EVK Board.png">
-</div><br>
+</div><br><br>
 
 
 
