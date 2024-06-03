@@ -55,6 +55,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 2. Locate the Windows 10 IoT Ent Arm64 ISO Image file. Path and file names may vary depending on version. Here is an example of where to access the file:
 
 `C:\nxp\ARM version\X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK\SW DVD9 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 OEM\Layer\19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_ENTERPRISES_OEM_A64FRE_en-us.iso`
+
 3. Rename this file to win10.img<br>
 
 >**Note: by using the img file extension, the mount option will be available in the next step.**<br>
