@@ -80,8 +80,8 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 2. Run the diskpart command and type list disk to show the disks on the Host PC
 3. Insert the microSD card into the host PC (using an adapter if necessary)
 4. Run list disk again in order to identify the disk # of your microSD card. Take note of which disk # is shown for the microSD card
-5. Type EXIT to leave the diskpart console.
-6. Navigate to the IoTEntOnNXP folder.
+5. Type EXIT to leave the diskpart console
+6. Navigate to the IoTEntOnNXP folder
 7. Type the following command: `make-winpe-enterprise.cmd /apply 1`<br>
 >**Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**<br><br>
 
