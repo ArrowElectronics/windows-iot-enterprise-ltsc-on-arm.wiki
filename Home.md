@@ -28,7 +28,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 - Download the [Microsoft ADK with support for Windows 10, version 2004](https://go.microsoft.com/fwlink/?linkid=2120254) to the NXP folder
 - Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
 - Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
-> Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft. 
+> **Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft. **
 - The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br>
 
 
@@ -72,7 +72,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`
-> Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.
+> **Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**
 
 
 
@@ -90,7 +90,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Type the following command:
 
  `make-winpe-enterprise.cmd /apply 1`
-> Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.
+> **Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
 
 > Note: This command can take 10 to 15 minutes to complete.
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
@@ -123,8 +123,8 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`
 
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
-> Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
-At this point the board is capable of booting from onboard eMMC.<br><br>
+> **Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
+**At this point the board is capable of booting from onboard eMMC.<br><br>**
 
 ### PART 5 – Installing Windows<br>
 - Ensure board is powered off
