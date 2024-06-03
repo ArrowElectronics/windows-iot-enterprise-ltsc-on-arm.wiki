@@ -15,21 +15,16 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/EVK%20Board.png" alt="EVK Board.png">
 </div><br><br>
 
-
-
-
-- [Host PC Setup](Host PC Setup)<br><br>
-
-## Host PC Setup
+## Host PC Setup<br>
 - Create a folder on the root of your Host PC named c:\nxp. Downloaded items in future steps should be saved in this folder unless otherwise specified
 - Go to nxp.com and set up an account to download the BSP prebuild binaries<br><br>
-## Prerequisite Software
+## Prerequisite Software<br>
 - Download the [NXP BSP Prebuild Binaries for Windows IoT](https://www.nxp.com/webapp/Download?colCode=WIN10_1.4.1_BINARIES&appType=license) to the NXP folder
 - Download the [Microsoft ADK with support for Windows 10, version 2004](https://go.microsoft.com/fwlink/?linkid=2120254) to the NXP folder
 - Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
 - Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
->** **Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft. ****
-- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br>
+**>Note: the OPK download requires a Microsoft CLA Customer License Agreement with Microsoft.**
+- The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
 
 
 ### PART 1 – Verifying Initial EVK Functionality
@@ -61,7 +56,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 
 `C:\nxp\ARM version\X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK\SW DVD9 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 OEM\Layer\19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_ENTERPRISES_OEM_A64FRE_en-us.iso`
 - Rename this file to win10.img
-> Note: by using the img file extension, the mount option will be available in the next step.
+**> Note: by using the img file extension, the mount option will be available in the next step.**
 - Right click on win10.img and select MOUNT which should mount the ISO as a drive on your system
 - Navigate to the sources folder on the Win 10 IoT Ent LTSC 2021 Arm ISO that is mounted
 - Locate the install.wim file and copy it into memory by right clicking and selecting Copy
@@ -72,7 +67,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`
-> **Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**
+**> Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**
 
 
 
@@ -90,9 +85,9 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Type the following command:
 
  `make-winpe-enterprise.cmd /apply 1`
-> **Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
+**>Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
 
-> Note: This command can take 10 to 15 minutes to complete.
+**> Note: This command can take 10 to 15 minutes to complete.**
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
 
 <br><br><div align="center">
@@ -119,11 +114,11 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 - Connect a USB-C cable to the desktop and the board's USB-C port. Then turn on the board
 - Execute the command:
 `.\flash_bootloader.cmd /device MX8M_PLUS_EVK /secure 0`
-> Note: The command syntax is as follows:
+**> Note: The command syntax is as follows:**
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`
 
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
-> **Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
+**> Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
 **At this point the board is capable of booting from onboard eMMC.<br><br>**
 
 ### PART 5 – Installing Windows<br>
@@ -157,7 +152,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 
 - Toggle power switch to ON
 - Ensure windows displays on the HDMI monitor
-- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.
+- Power cycle the board to confirm that Windows operates properly. Try opening certain applications and running them while noting that there are certain limitations in windows PE.<br><br>
 
 ## Appendix<br><br>
 This quick start guide contains all necessary steps to install Windows IoT Enterprise LTSC 2021 Arm Edition on an NXP i.MX8 PLUS EVK Board. Many of these steps came from the following resources. For further information, please review them directly.
