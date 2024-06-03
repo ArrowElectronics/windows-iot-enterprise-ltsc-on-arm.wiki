@@ -100,6 +100,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 </div><br><br>
 
 9. Safely eject microSD card from host PC.
+
 At this point the Windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.<br><br>
 
 ### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
