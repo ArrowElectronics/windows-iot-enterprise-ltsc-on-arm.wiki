@@ -38,9 +38,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 
 <br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/eMMC%20boot.png" alt="eMMC boot.png">
-</div><br><br><div align="center">
-    i.MX 8M Plus EVK Board
-</div><br>
+</div><br><br>
 
 3. Connect monitor to the HDMI port
 4. Plug in power adapter to USB C Port 0
