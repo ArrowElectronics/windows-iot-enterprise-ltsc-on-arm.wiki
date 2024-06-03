@@ -56,7 +56,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 
 `C:\nxp\ARM version\X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK\SW DVD9 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 OEM\Layer\19044.1288.211006-0501.21h2_release_svc_refresh_CLIENT_ENTERPRISES_OEM_A64FRE_en-us.iso`
 - Rename this file to win10.img
-**> Note: by using the img file extension, the mount option will be available in the next step.**
+**Note: by using the img file extension, the mount option will be available in the next step.**
 - Right click on win10.img and select MOUNT which should mount the ISO as a drive on your system
 - Navigate to the sources folder on the Win 10 IoT Ent LTSC 2021 Arm ISO that is mounted
 - Locate the install.wim file and copy it into memory by right clicking and selecting Copy
@@ -67,7 +67,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`
-**> Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**
+>**Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**
 
 
 
@@ -85,9 +85,9 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 - Type the following command:
 
  `make-winpe-enterprise.cmd /apply 1`
-**>Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
+>**Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
 
-**> Note: This command can take 10 to 15 minutes to complete.**
+>**Note: This command can take 10 to 15 minutes to complete.**
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
 
 <br><br><div align="center">
@@ -114,11 +114,11 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 - Connect a USB-C cable to the desktop and the board's USB-C port. Then turn on the board
 - Execute the command:
 `.\flash_bootloader.cmd /device MX8M_PLUS_EVK /secure 0`
-**> Note: The command syntax is as follows:**
+>**Note: The command syntax is as follows:**
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`
 
 - When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
-**> Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
+>**Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
 **At this point the board is capable of booting from onboard eMMC.<br><br>**
 
 ### PART 5 – Installing Windows<br>
