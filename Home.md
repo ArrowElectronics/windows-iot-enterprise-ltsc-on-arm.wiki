@@ -95,14 +95,14 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 > Note: This command can take 10 to 15 minutes to complete.
 - View the microSD card from your host PC and notice that it contains some files indicating the windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB
 
-<br><div align="center">
+<br><br><div align="center">
     <img src="https://github.com/ArrowElectronics/windows-iot-enterprise-ltsc-on-arm/blob/main/Windows%20iot%20enterprise%20ltsc%20on%20arm%20images/Windows%20operating%20system.png" alt="Windows operating system.png">
-</div><br>
+</div><br><br>
 
 - Safely eject microSD card from host PC.
 At this point the windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.
 
-### PART 4 - Flashing NXP Bootloader Firmware to eMMC
+#### PART 4 - Flashing NXP Bootloader Firmware to eMMC
 By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install windows from an microSD card or any extra cables. Note: The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
 - To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
@@ -126,7 +126,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 > Note: if you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
 At this point the board is capable of booting from onboard eMMC.
 
-### PART 5 – Installing Windows
+#### PART 5 – Installing Windows
 - Ensure board is powered off
 - Remove the microSD card from the host PC and insert it into the board
 - Adjust DIP switches on the board to enable microSD card boot mode
@@ -144,7 +144,7 @@ At this point the board is capable of booting from onboard eMMC.
 - Connect a USB hub to USB port 1 and connect a mouse and keyboard to the hub
 - Carry out the windows installation process
 
-### PART 6 – Booting the Board into Windows from eMMC
+#### PART 6 – Booting the Board into Windows from eMMC
 
 - Ensure board is powered off
 - Set the DIP switches back to eMMC boot mode. (The microSD may remain installed but is no longer necessary.)
