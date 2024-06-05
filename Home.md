@@ -68,7 +68,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 7. Navigate back up to your root `nxp` folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for Windows IoT. Enter the `IoTEntOnNXP` folder and paste the `install.wim` file into this folder
 
 #### Inject NXP Drivers into the Image
-1. Open the command prompt as an administrator and navigate to that same IoTEntOnNXP folder
+1. Open the command prompt as an administrator and navigate to that same `IoTEntOnNXP` folder
 2. Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`<br>
