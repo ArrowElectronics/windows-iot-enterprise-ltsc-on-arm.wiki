@@ -64,7 +64,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 >**Note: by using the img file extension, the mount option will be available in the next step.**<br>
 4. Right click on `win10.img` and select MOUNT which should mount the ISO as a drive on your system
 5. Navigate to the source folder on the Win 10 IoT Ent LTSC 2021 Arm ISO that is mounted
-6. Locate the `install.wim` file and copy it into memory by right clicking and selecting Copy
+6. Locate the `install.wim` file and copy it into memory by right clicking and selecting copy
 7. Navigate back up to your root `nxp` folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for Windows IoT. Enter the `IoTEntOnNXP` folder and paste the `install.wim` file into this folder
 
 #### Inject NXP Drivers into the Image
