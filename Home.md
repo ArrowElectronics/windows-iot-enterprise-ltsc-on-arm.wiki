@@ -20,7 +20,7 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 
 ## Host PC Setup<br>
 1. Create a folder on the root of your Host PC named `c:\nxp`. Downloaded items in future steps should be saved in this folder unless otherwise specified
-2. Go to `[nxp.com](http://nxp.com/)` and set up an account to download the BSP prebuild binaries<br><br>
+2. Go to [nxp.com](http://nxp.com/) and set up an account to download the BSP prebuild binaries<br><br>
 ## Prerequisite Software<br>
 1. Download the [NXP BSP Prebuild Binaries for Windows IoT](https://www.nxp.com/webapp/Download?colCode=WIN10_1.4.1_BINARIES&appType=license) to the NXP folder
 2. Download the [Microsoft ADK with support for Windows 10, version 2004](https://go.microsoft.com/fwlink/?linkid=2120254) to the NXP folder
