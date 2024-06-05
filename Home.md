@@ -20,14 +20,14 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 
 ## Host PC Setup<br>
 1. Create a folder on the root of your Host PC named `c:\nxp`. Downloaded items in future steps should be saved in this folder unless otherwise specified
-2. Go to `nxp.com` and set up an account to download the BSP prebuild binaries<br><br>
+2. Go to `[nxp.com](http://nxp.com/)` and set up an account to download the BSP prebuild binaries<br><br>
 ## Prerequisite Software<br>
 1. Download the [NXP BSP Prebuild Binaries for Windows IoT](https://www.nxp.com/webapp/Download?colCode=WIN10_1.4.1_BINARIES&appType=license) to the NXP folder
 2. Download the [Microsoft ADK with support for Windows 10, version 2004](https://go.microsoft.com/fwlink/?linkid=2120254) to the NXP folder
 3. Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
 4. Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
 >**Note: The OPK download requires a Microsoft CLA Customer License Agreement with Microsoft.**
-5. The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
+5. The `UUU` (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
 
 
 ### PART 1 – Verifying Initial EVK Functionality
@@ -65,7 +65,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 4. Right click on `win10.img` and select MOUNT which should mount the ISO as a drive on your system
 5. Navigate to the source folder on the Win 10 IoT Ent LTSC 2021 Arm ISO that is mounted
 6. Locate the `install.wim` file and copy it into memory by right clicking and selecting Copy
-7. Navigate back up to your root nxp folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for Windows IoT. Enter the IoTEntOnNXP folder and paste the `install.wim` file into this folder
+7. Navigate back up to your root `nxp` folder and then into the folder where you previously unzipped the NXP BSP prebuild binaries for Windows IoT. Enter the `IoTEntOnNXP` folder and paste the `install.wim` file into this folder
 
 #### Inject NXP Drivers into the Image
 1. Open the command prompt as an administrator and navigate to that same IoTEntOnNXP folder
@@ -82,11 +82,11 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 
 #### Deploy Image to MicroSD Card
 1. If not already open, open a command prompt as administrator
-2. Run the diskpart command and type list disk to show the disks on the Host PC
+2. Run the `diskpart` command and type list disk to show the disks on the Host PC
 3. Insert the microSD card into the host PC (using an adapter if necessary)
 4. Run list disk again in order to identify the disk # of your microSD card. Take note of which disk # is shown for the microSD card
-5. Type EXIT to leave the diskpart console
-6. Navigate to the IoTEntOnNXP folder
+5. Type EXIT to leave the `diskpart` console
+6. Navigate to the `IoTEntOnNXP` folder
 7. Type the following command: `make-winpe-enterprise.cmd /apply 1`<br>
 >**Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**<br><br>
 
@@ -102,12 +102,12 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 At this point the Windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.<br><br>
 
 ### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
-By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install Windows from a microSD card or any extra cables. **Note:** The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
-1. To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
+By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install Windows from a microSD. **Note:** The `UUU` tool requires `UUU` boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable `UUU` download support in U-Boot in final designs.
+1. To flash the bootable firmware to eMMC, we recommend downloading the `UUU` (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 2. Navigate to the firmware directory. In the source package, it is in ```imx-windows-iot\BSP\firmware```
-3. Create a directory, tools and inside this directory, create a directory uuu
-4. Download the UUU tool and copy it into the `firmware\tools\uuu\` directory
+3. Create a directory, tools and inside this directory, create a directory `uuu`
+4. Download the `UUU` tool and copy it into the `firmware\tools\uuu\` directory
 5. Power off board
 6. Switch the target board to USB download mode using DIP switches
 
@@ -167,7 +167,7 @@ This quick start guide contains all necessary steps to install Windows IoT Enter
 3. [Microsoft Getting Started with Windows 10 IoT Enterprise on the NXP i.MX 8M Plus EVK YouTube Video](https://youtu.be/mDbfaneYy8Y?si=hefApkId_mfZNSW_)
 4. [How to Install Windows IoT Enterprise on an ARM NXP I.MX8M Plus Board](https://www.youtube.com/watch?v=JAb-wy5k5Ms)
 
-MicroSD card densities larger than 32 GB may also be used with some changes. A 64 GB card was tested to work as long as the make-winpe-enterprise.cmd file is modified before running the command. Edit the make-winpe-enterprise.cmd file at or near line 807 as follows:
+MicroSD card densities larger than 32 GB may also be used with some changes. A 64 GB card was tested to work as long as the make-winpe-enterprise.cmd file is modified before running the command. Edit the `make-winpe-enterprise.cmd` file at or near line 807 as follows:
 
 
 Before: `echo create partition primary >> diskpart.txt`
