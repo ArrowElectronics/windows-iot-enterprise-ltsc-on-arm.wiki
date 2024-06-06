@@ -112,7 +112,7 @@ Change the command below to match your microSD card disk number.
 ```
 
 ```
-Note: This command can take 10 to 15 minutes to complete.<br><br>
+Note: This command can take 10 to 15 minutes to complete.
 ```
 
 8. View the microSD card from your host PC and notice that it contains some files indicating the Windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB<br>
