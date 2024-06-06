@@ -126,12 +126,12 @@ Note: This command can take 10 to 15 minutes to complete.<br><br>
 At this point the Windows installer is loaded onto the microSD card. It is now time to load the NXP bootloader to the onboard eMMC.<br><br>
 
 ### PART 4 - Flashing NXP Bootloader Firmware to eMMC<br>
-By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install Windows from a microSD. **Note:** The `UUU` tool requires `UUU` boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable `UUU` download support in U-Boot in final designs.
-1. To flash the bootable firmware to eMMC, we recommend downloading the `UUU` (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
+By flashing the bootloader to the eMMC memory, it will be possible for the board to boot and then later install Windows from a microSD. **Note:** The UUU tool requires UUU boot support to be enabled (as in this design). However, for security reasons, it is recommended to disable UUU download support in U-Boot in final designs.
+1. To flash the bootable firmware to eMMC, we recommend downloading the UUU (Universal Update Utility) 1.5.21 tool used for BSP testing from: 
 https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 2. Navigate to the firmware directory. In the source package, it is in ```imx-windows-iot\BSP\firmware```
 3. Create a directory, tools and inside this directory, create a directory `uuu`
-4. Download the `UUU` tool and copy it into the `firmware\tools\uuu\` directory
+4. Download the UUU tool and copy it into the `firmware\tools\uuu\` directory
 5. Power off board
 6. Switch the target board to USB download mode using DIP switches
 
