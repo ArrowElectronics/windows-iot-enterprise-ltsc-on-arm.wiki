@@ -84,10 +84,9 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 `make-winpe-enterprise.cmd / disable_updates / test_signing`<br>
 
 
-```
-Note: This command can take approximately 30 minutes. When finished, an out folder will have
-been created with the necessary operating system and driver files inside.
-```
+
+>**Note: This command can take approximately 30 minutes. When finished, an out folder will have
+been created with the necessary operating system and driver files inside.**
 
 
 <br><div align="center">
@@ -103,15 +102,9 @@ been created with the necessary operating system and driver files inside.
 6. Navigate to the `IoTEntOnNXP` folder
 7. Type the following command: `make-winpe-enterprise.cmd /apply 1`<br>
 
-```
-Note: The example command below uses disk 1 for the microSD card disk. It is important to note the 
-correct disk number to avoid losing data on a drive on your host PC with the following command. 
-Change the command below to match your microSD card disk number.
-```
+>**Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**
+>**Note: This command can take 10 to 15 minutes to complete.**
 
-```
-Note: This command can take 10 to 15 minutes to complete.
-```
 
 8. View the microSD card from your host PC and notice that it contains some files indicating the Windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB<br>
 
@@ -141,9 +134,7 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 8. Execute the command:
 `.\flash_bootloader.cmd /device MX8M_PLUS_EVK /secure 0`<br>
 
-```
-Note: The command syntax is as follows:
-```
+>**Note: The command syntax is as follows:**
 
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`<br>
 
@@ -152,11 +143,7 @@ Note: The command syntax is as follows:
 
 
 
-```
-Note: If you receive a message, “Failure open usb device” this may be related 
-to the driver not having been loaded. Simply remove the USB cable, power cycle 
-the board, reinsert the USB cable, and try again.
-```
+>**Note: If you receive a message, “Failure open usb device” this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.**
 
 At this point the board is capable of booting from onboard eMMC.
 <br><br>
