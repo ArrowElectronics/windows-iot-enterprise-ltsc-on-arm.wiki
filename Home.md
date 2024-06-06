@@ -84,8 +84,11 @@ Note: by using the img file extension, the mount option will be available in the
 2. Run the following command to prepare the WinPE image for the microSD Card:
 
 `make-winpe-enterprise.cmd / disable_updates / test_signing`<br>
->**Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.**<br>
 
+
+```
+Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.<br><br>
+```
 
 
 <br><div align="center">
@@ -100,9 +103,15 @@ Note: by using the img file extension, the mount option will be available in the
 5. Type EXIT to leave the `diskpart` console
 6. Navigate to the `IoTEntOnNXP` folder
 7. Type the following command: `make-winpe-enterprise.cmd /apply 1`<br>
->**Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.**<br><br>
 
->**Note: This command can take 10 to 15 minutes to complete.**
+```
+Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.<br><br>
+```
+
+```
+Note: This command can take 10 to 15 minutes to complete.<br><br>
+```
+
 8. View the microSD card from your host PC and notice that it contains some files indicating the Windows PE operating system has been loaded. Results may vary but the used disk space should be approximately 5 GB<br>
 
 <br><br><div align="center">
@@ -130,7 +139,11 @@ https://github.com/nxp-imx/mfgtools/releases/tag/uuu_1.5.21
 7. Connect a USB-C cable to the desktop and the board's USB-C port. Then turn on the board
 8. Execute the command:
 `.\flash_bootloader.cmd /device MX8M_PLUS_EVK /secure 0`<br>
->**Note: The command syntax is as follows:**<br>
+
+```
+Note: The command syntax is as follows:<br><br>
+```
+
 `.\flash_bootloader.cmd /device <device_name> /secure <insecure=0, secure=1>`<br>
 
 9. When the process is complete, power off the board. Disconnect the USB-C cable and connect the board to the PC. Failure to disconnect from the PC may cause errors in subsequent steps
