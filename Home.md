@@ -155,7 +155,9 @@ Note: The command syntax is as follows:
 
 
 ```
-Note: If you receive a message,` “Failure open usb device” `this may be related to the driver not having been loaded. Simply remove the USB cable, power cycle the board, reinsert the USB cable, and try again.
+Note: If you receive a message,` “Failure open usb device” `this may be related 
+to the driver not having been loaded. Simply remove the USB cable, power cycle 
+the board, reinsert the USB cable, and try again.
 ```
 
 At this point the board is capable of booting from onboard eMMC.
