@@ -155,7 +155,7 @@ Note: The command syntax is as follows:
 
 
 ```
-Note: If you receive a message, `“Failure open usb device”` this may be related 
+Note: If you receive a message, “Failure open usb device” this may be related 
 to the driver not having been loaded. Simply remove the USB cable, power cycle 
 the board, reinsert the USB cable, and try again.
 ```
