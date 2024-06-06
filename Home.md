@@ -106,7 +106,9 @@ been created with the necessary operating system and driver files inside.
 7. Type the following command: `make-winpe-enterprise.cmd /apply 1`<br>
 
 ```
-Note: The example command below uses disk 1 for the microSD card disk. It is important to note the correct disk number to avoid losing data on a drive on your host PC with the following command. Change the command below to match your microSD card disk number.<br><br>
+Note: The example command below uses disk 1 for the microSD card disk. It is important to note the 
+correct disk number to avoid losing data on a drive on your host PC with the following command. 
+Change the command below to match your microSD card disk number.
 ```
 
 ```
