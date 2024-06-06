@@ -25,8 +25,9 @@ This guide explains how to install Windows 10 IoT Enterprise LTSC 2021 Arm Editi
 1. Download the [NXP BSP Prebuild Binaries for Windows IoT](https://www.nxp.com/webapp/Download?colCode=WIN10_1.4.1_BINARIES&appType=license) to the NXP folder
 2. Download the [Microsoft ADK with support for Windows 10, version 2004](https://go.microsoft.com/fwlink/?linkid=2120254) to the NXP folder
 3. Download the [Microsoft Windows PE add-on for ADK version 2004](https://go.microsoft.com/fwlink/?linkid=2120253) to the NXP folder
-4. Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder
-''' **Note: The OPK download requires a Microsoft CLA Customer License Agreement with Microsoft.** '''
+4. Download the [X23-15068 Win 10 IoT Enterprise 2021 LTSC Base 21H2 Arm64 English OPK](https://www.microsoftoem.com/SoftwareOrderCenter/SoftwareOrder) to the NXP folder<br>
+''' 
+>**Note: The OPK download requires a Microsoft CLA Customer License Agreement with Microsoft.** '''
 5. The UUU (Universal Update Utility) download is also necessary but will be shown in a later step<br><br>
 
 
