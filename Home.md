@@ -69,7 +69,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 
 
 ```
-Note: by using the img file extension, the mount option will be available in the next step.<br><br>
+Note: by using the img file extension, the mount option will be available in the next step.
 ```
 
 
@@ -87,7 +87,8 @@ Note: by using the img file extension, the mount option will be available in the
 
 
 ```
-Note: This command can take approximately 30 minutes. When finished, an out folder will have been created with the necessary operating system and driver files inside.<br><br>
+Note: This command can take approximately 30 minutes. When finished, an out folder will have
+been created with the necessary operating system and driver files inside.
 ```
 
 
