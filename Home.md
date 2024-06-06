@@ -68,9 +68,7 @@ The EVK ships with linux installed on the onboard eMMC but will be erased in fur
 3. Rename this file to win10.img<br>
 
 
-```
-Note: by using the img file extension, the mount option will be available in the next step.
-```
+>**Note: By using the img file extension, the mount option will be available in the next step.**
 
 
 
